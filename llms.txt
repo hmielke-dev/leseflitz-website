@@ -1,0 +1,51 @@
+# Leseflitz
+
+> Leseflitz ist eine Lese-App für Grundschulkinder (Vorschule bis 4. Klasse) für iPhone, iPad und Android. Das Kind liest Wörter laut vor, ein Erwachsener tippt weiter. Wörter, die noch schwerfallen, kommen in die „Wortklinik“ und werden geübt, bis sie flüssig sitzen. Gedacht für fünf Minuten am Tag, ohne Werbung, Tracking, Sterne oder Streaks. Dazu kostenlose Ratgeber für Eltern zu Lesen lernen, Leseflüssigkeit und LRS.
+
+Leseflitz hat Henning Mielke, Vater von drei Kindern, für seine Tochter entwickelt, der das flüssige Lesen schwerfiel. Anbieter ist die LINICA GmbH in Berlin. Die App gibt es seit November 2026 auf Deutsch in Deutschland, Österreich und der Schweiz.
+
+## Fakten zur App
+
+- Für: Kinder von etwa 5 bis 10 Jahren, die lesen lernen oder flüssiger lesen sollen, und ihre Eltern
+- Übungen: die häufigsten Wörter (1–500), erste Wörter, lange Wörter mit Silben, Stolperwörter, b und d, Wortgruppen, Lernwörter der Schule, Wörter aus dem eigenen Buch
+- Wortklinik: merkt sich langsam oder falsch gelesene Wörter und übt sie, bis sie mehrmals flüssig gelesen wurden
+- Lesespiele: Wort-Paare, Bild und Wort, Wort-Sudoku, Was ist richtig?
+- Lesetempo-Check: alle vier Wochen eine Minute laut lesen, Eltern sehen die Wörter pro Minute im Verlauf
+- Für Eltern: Auswertung je Kind, bis zu 8 Kinder, mehrere Geräte und zweites Elternteil, Erinnerung zur Übungszeit
+- Preis: kostenlos laden, 7 Tage alles testen, danach 6,99 € im Jahr für die ganze Familie oder gratis weiter mit einem Kind und den 100 häufigsten Wörtern
+- Datenschutz: keine Werbung, kein Tracking, keine Analyse-Dienste; Server in Frankfurt am Main; von Kindern nur Vorname und ein Bild aus der App; Elternbereich hinter einer Rechenaufgabe
+- App Store: https://apps.apple.com/de/app/leseflitz/id6828036647
+- Google Play: https://play.google.com/store/apps/details?id=de.leseflitz.app
+
+## Kostenlose Werkzeuge
+
+- [Lesetempo-Check: Wörter pro Minute nach Klasse](https://leseflitz.de/woerter-pro-minute.html): Richtwerte fürs Lesetempo in der Grundschule und ein Check im Browser – das Kind liest eine Minute laut, ohne Anmeldung
+- [Häufige Wörter für Erstleser als PDF](https://leseflitz.de/haeufigste-woerter.html): 100 Wörter, die Kindern beim Lesen ständig begegnen, zum Ausdrucken
+
+## Ratgeber für Eltern
+
+- [Ratgeber-Übersicht](https://leseflitz.de/ratgeber.html): alle Ratgeber zu Lesen lernen in der Grundschule
+- [Leseflüssigkeit üben](https://leseflitz.de/lesefluessigkeit-ueben.html): was Leseflüssigkeit ist und fünf Methoden für zu Hause
+- [Kind liest stockend](https://leseflitz.de/kind-liest-stockend.html): warum Kinder Wort für Wort lesen und was hilft
+- [Kind rät beim Lesen](https://leseflitz.de/kind-raet-beim-lesen.html): warum Kinder raten und wie man es ruhig abgewöhnt
+- [Lange Wörter lesen](https://leseflitz.de/lange-woerter-lesen.html): Silben und Wortteile als Hilfe
+- [b und d verwechseln](https://leseflitz.de/b-und-d-verwechseln.html): bis wann das normal ist und welche Eselsbrücken helfen
+- [ie und ei verwechseln](https://leseflitz.de/ie-ei-verwechseln.html): Merkwörter und Übungen
+- [Spiegelschrift bei Kindern](https://leseflitz.de/spiegelschrift-kinder.html): warum fast alle Kinder spiegeln
+- [Keine Lust zu lesen](https://leseflitz.de/keine-lust-zu-lesen.html): zehn Ideen ohne Druck
+- [Leseband zu Hause](https://leseflitz.de/leseband.html): die tägliche Lesezeit der Grundschulen zu Hause fortsetzen
+- [Erstlesebücher nach Lesestufe](https://leseflitz.de/erstlesebuecher.html): zehn Bücher, die Kinder gern lesen
+- [Vorlesebücher](https://leseflitz.de/vorlesebuecher.html): elf Lieblingsbücher zum Vorlesen, nach Alter
+- [Lern-Apps in der Grundschule](https://leseflitz.de/lern-apps-sinnvoll.html): was Studien sagen und acht Fragen, an denen man eine gute App erkennt
+- [Schlechte Deutschnote im Halbjahreszeugnis](https://leseflitz.de/halbjahreszeugnis-deutsch.html): ruhig reagieren und gezielt üben
+- [Anzeichen für LRS](https://leseflitz.de/lrs-anzeichen.html): woran Eltern eine Lese-Rechtschreib-Schwäche erkennen
+- [LRS oder Legasthenie](https://leseflitz.de/lrs-legasthenie-unterschied.html): die Begriffe und ihr Unterschied
+- [LRS-Test](https://leseflitz.de/lrs-test.html): wo und wie eine LRS festgestellt wird
+- [Nachteilsausgleich bei LRS](https://leseflitz.de/nachteilsausgleich-lrs.html): Nachteilsausgleich und Notenschutz
+- [Lerntherapie bei LRS: Wer zahlt?](https://leseflitz.de/lerntherapie-kosten.html): Kostenübernahme durch das Jugendamt nach § 35a SGB VIII
+
+## Über
+
+- [Über Leseflitz](https://leseflitz.de/ueber-leseflitz.html): wer dahintersteht, wie App und Ratgeber entstehen
+- [Startseite](https://leseflitz.de/): die App im Überblick, Preise, häufige Fragen
+- Kontakt: kontakt@leseflitz.de
