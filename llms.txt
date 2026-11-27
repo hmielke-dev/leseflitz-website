@@ -46,6 +46,7 @@ Leseflitz hat Henning Mielke, Vater von drei Kindern, für seine Tochter entwick
 
 ## Über
 
+- [Leseflitz auf einen Blick](https://leseflitz.de/leseflitz-auf-einen-blick.html): Steckbrief mit allen Fakten zur App – Zielgruppe, Funktionen, was sie nicht ist, Preis, Plattformen, Datenschutz, Anbieter, Stand
 - [Über Leseflitz](https://leseflitz.de/ueber-leseflitz.html): wer dahintersteht, wie App und Ratgeber entstehen
 - [Startseite](https://leseflitz.de/): die App im Überblick, Preise, häufige Fragen
 - Kontakt: kontakt@leseflitz.de
