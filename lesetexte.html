@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- ENTWURF, noch nicht verlinkt (nicht in Sitemap, Navigation, Ratgeber-Übersicht, llms.txt) – wartet auf Hennings Freigabe der Texte.
+     Beim Freischalten:
+     1. noindex-Zeile unten entfernen, datePublished/dateModified und „Stand“ auf den Freigabetag setzen.
+     2. ratgeber.html: in der Gruppe „Leseflüssigkeit und Lesetempo“ eintragen und unter „Werkzeuge zum Mitnehmen“
+        „Lesetexte für Klasse 1–4 als PDF“ ergänzen (auch im Schema der Übersicht).
+     3. „Weiterlesen“ auf woerter-pro-minute.html, lesefluessigkeit-ueben.html, kind-liest-stockend.html, blitzlesen.html
+        und erstlesebuecher.html um „Lesetexte für Klasse 1 bis 4“ ergänzen.
+     4. sitemap.xml (lesetexte.html, lastmod) und llms.txt (Abschnitt Ratgeber) eintragen.
+     Texte und PDFs NICHT von Hand ändern: Quelle ist Leseflitz/ratgeber/pdf/lesetexte.json,
+     neu bauen mit  node ratgeber/pdf/baue-lesetexte.cjs <Website-Ordner>  (schreibt den Teil zwischen den LESETEXTE-Marken
+     und die vier PDFs leseflitz-lesetexte-klasse-1…4.pdf). -->
+<meta name="robots" content="noindex">
+<title>Lesetexte Klasse 1–4: kostenlos zum Ausdrucken | Leseflitz</title>
+<meta name="description" content="12 kostenlose Lesetexte für die Grundschule, je drei für Klasse 1 bis 4: kurze Geschichten zum Vorlesenlassen, mit Wortzahl und als PDF. Dazu: so übt ihr damit zehn Minuten am Tag.">
+<link rel="canonical" href="https://leseflitz.de/lesetexte.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://leseflitz.de/lesetexte.html">
+<meta property="og:title" content="Lesetexte für Klasse 1 bis 4 – kostenlos zum Ausdrucken">
+<meta property="og:description" content="12 kostenlose Lesetexte für die Grundschule, je drei für Klasse 1 bis 4: kurze Geschichten zum Vorlesenlassen, mit Wortzahl und als PDF. Dazu: so übt ihr damit zehn Minuten am Tag.">
+<meta property="og:image" content="https://leseflitz.de/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Lesetexte für Klasse 1 bis 4 – kostenlos zum Ausdrucken",
+      "description": "12 kostenlose Lesetexte für die Grundschule, je drei für Klasse 1 bis 4: kurze Geschichten zum Vorlesenlassen, mit Wortzahl und als PDF. Dazu: so übt ihr damit zehn Minuten am Tag.",
+      "inLanguage": "de",
+      "url": "https://leseflitz.de/lesetexte.html",
+      "mainEntityOfPage": "https://leseflitz.de/lesetexte.html",
+      "image": "https://leseflitz.de/img/og.jpg",
+      "datePublished": "2026-11-27",
+      "dateModified": "2026-11-27",
+      "author": { "@type": "Person", "@id": "https://leseflitz.de/ueber-leseflitz.html#henning", "name": "Henning Mielke",
+                  "url": "https://leseflitz.de/ueber-leseflitz.html" },
+      "publisher": { "@type": "Organization", "@id": "https://leseflitz.de/#org", "name": "LINICA GmbH",
+                     "logo": { "@type": "ImageObject", "url": "https://leseflitz.de/img/logo-400.png" } },
+      "associatedMedia": [
+        { "@type": "MediaObject", "name": "Lesetexte 1. Klasse (PDF)", "encodingFormat": "application/pdf", "contentUrl": "https://leseflitz.de/leseflitz-lesetexte-klasse-1.pdf" },
+        { "@type": "MediaObject", "name": "Lesetexte 2. Klasse (PDF)", "encodingFormat": "application/pdf", "contentUrl": "https://leseflitz.de/leseflitz-lesetexte-klasse-2.pdf" },
+        { "@type": "MediaObject", "name": "Lesetexte 3. Klasse (PDF)", "encodingFormat": "application/pdf", "contentUrl": "https://leseflitz.de/leseflitz-lesetexte-klasse-3.pdf" },
+        { "@type": "MediaObject", "name": "Lesetexte 4. Klasse (PDF)", "encodingFormat": "application/pdf", "contentUrl": "https://leseflitz.de/leseflitz-lesetexte-klasse-4.pdf" }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://leseflitz.de/" },
+        { "@type": "ListItem", "position": 2, "name": "Ratgeber", "item": "https://leseflitz.de/ratgeber.html" },
+        { "@type": "ListItem", "position": 3, "name": "Lesetexte für Klasse 1 bis 4", "item": "https://leseflitz.de/lesetexte.html" }
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Welcher Lesetext passt zu meinem Kind?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Die Klassenstufe ist nur ein Anhaltspunkt. Fangt lieber eine Stufe leichter an. Bleibt euer Kind bei vielen Wörtern hängen, nehmt einen leichteren Text; liest es ihn schon beim ersten Mal flüssig, darf es der nächste sein." } },
+    { "@type": "Question", "name": "Wie oft soll mein Kind einen Text lesen?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ruhig zwei- oder dreimal an verschiedenen Tagen. Wiederholtes lautes Lesen kurzer Texte gilt als bewährte Übung für die Leseflüssigkeit; beim zweiten Mal klingt es meist schon flüssiger." } },
+    { "@type": "Question", "name": "Wie lange sollte mein Kind am Tag lesen üben?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Zehn Minuten am Tag reichen. Kurz und regelmäßig bringt mehr als eine lange Übungsstunde am Wochenende. Hört auf, solange es noch Spaß macht." } },
+    { "@type": "Question", "name": "Kann ich mit diesen Texten das Lesetempo messen?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Dafür gibt es den Lesetempo-Check auf leseflitz.de. Er nutzt eigene, andere Texte, damit euer Kind beim Messen einen unbekannten Text liest. Die Texte hier sind zum Üben gedacht." } }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a href="./" class="logo"><picture><source srcset="img/logo.webp" type="image/webp"><img src="img/logo-400.png" alt="Leseflitz" width="400" height="125"></picture></a>
+    <nav aria-label="Seite"><a href="./">Start</a><a href="ratgeber.html">Ratgeber</a><a href="#klasse-1">Texte</a><a href="#fragen">Fragen</a></nav>
+  </header>
+  <main>
+
+  <article class="ratgeber">
+  <p class="crumbs"><a href="./">Startseite</a> › <a href="ratgeber.html">Ratgeber</a> › Lesetexte für Klasse 1 bis 4</p>
+  <h1>Lesetexte für Klasse 1 bis 4 – kostenlos zum Ausdrucken</h1>
+  <p class="stand">Von <a href="ueber-leseflitz.html">Henning Mielke</a> · Stand: November 2026</p>
+  <p class="lead">Hier findet ihr zwölf kurze Geschichten zum Vorlesenlassen, je drei für die 1., 2., 3. und 4. Klasse.
+    Jede hat eine kleine Handlung und ein Ende, über das man reden kann – vom Wackelzahn bis zur Krähe, die Pausenbrote
+    stiehlt. Zu jedem Text steht die Wortzahl, und alle gibt es als PDF zum Ausdrucken: kostenlos, ohne Anmeldung.</p>
+  <p>Direkt zu: <a href="#klasse-1">1. Klasse</a> · <a href="#klasse-2">2. Klasse</a> · <a href="#klasse-3">3. Klasse</a>
+    · <a href="#klasse-4">4. Klasse</a></p>
+
+  <h2 id="ueben">So übt ihr mit den Texten</h2>
+  <p>Für flüssiges Lesen empfehlen Fachleute regelmäßige Leseübungen und das wiederholte laute Lesen kurzer
+    Texte.<sup><a href="#q1">1</a></sup> Zehn Minuten am Tag reichen dafür. Eine Übungsrunde kann so aussehen:</p>
+  <ol>
+    <li><b>Text aussuchen.</b> Die Klassenstufe ist nur ein Anhaltspunkt – fangt lieber eine Stufe leichter an. Ein
+      Erfolgserlebnis am Anfang ist mehr wert als ein schwerer Text.</li>
+    <li><b>Laut lesen lassen.</b> Euer Kind liest, ihr hört zu. Stockt es, zeigt ruhig auf das Wort und lest es gemeinsam
+      Silbe für Silbe. Mehr dazu: <a href="kind-raet-beim-lesen.html">Kind rät beim Lesen</a>.</li>
+    <li><b>Kurz drüber reden.</b> Was ist passiert? Was war lustig? So merkt ihr, ob euer Kind beim Lesen auch versteht.</li>
+    <li><b>Am nächsten Tag noch einmal.</b> Denselben Text zwei- oder dreimal zu lesen, ist kein Mogeln – beim zweiten Mal
+      klingt es schon flüssiger, und das spürt euer Kind.</li>
+  </ol>
+  <ul class="ticks">
+    <li><b>Bleibt euer Kind bei vielen Wörtern hängen,</b> nehmt einen leichteren Text. Liest es einen Text schon beim
+      ersten Mal flüssig, darf es der nächste sein.</li>
+    <li><b>Aufhören, solange es Spaß macht:</b> lieber ein Absatz weniger als ein Kind, das morgen nicht mehr will.</li>
+    <li><b>Vorlesen nicht vergessen:</b> Lest eurem Kind weiter Geschichten vor, die es selbst noch nicht lesen kann.
+      Ideen: <a href="vorlesebuecher.html">unsere Lieblingsbücher zum Vorlesen</a>.</li>
+  </ul>
+  <!-- LESETEXTE:START (erzeugt von Leseflitz/ratgeber/pdf/baue-lesetexte.cjs – nicht von Hand ändern) -->
+  <h2 id="klasse-1">Lesetexte für die 1. Klasse</h2>
+  <p class="note">Drei Texte mit je etwa 145 Wörtern. <a href="leseflitz-lesetexte-klasse-1.pdf">Alle drei als PDF zum Ausdrucken</a> (eine Seite pro Text).</p>
+  <section class="lesetext k1" id="k1-wackelzahn" aria-labelledby="k1-wackelzahn-titel">
+    <h3 id="k1-wackelzahn-titel">Der Wackelzahn</h3>
+    <p class="lt-meta">Klasse 1 · 154 Wörter · <a href="leseflitz-lesetexte-klasse-1.pdf#page=1">Als PDF drucken</a></p>
+    <p class="lt-text">Ella hat einen Wackelzahn. Er ist vorne oben. Beim Frühstück wackelt er schon sehr. Ella beißt in ein Brot. Der Zahn bleibt drin. Sie beißt in einen Apfel. Der Zahn bleibt immer noch drin. „So ein frecher Zahn“, sagt Ella. Papa holt einen Faden. „Wir binden ihn an die Tür“, sagt er. Ella schüttelt den Kopf. Das ist ihr zu wild. In der Schule zeigt sie allen ihren Zahn. Die Kinder staunen. In der Pause spielt Ella Fangen. Sie rennt und lacht und rennt. Dann ist da plötzlich ein Loch in ihrem Mund. Wo ist der Zahn? Alle Kinder suchen im Sand. Karl findet ihn neben der Rutsche. Er ist klein und weiß wie eine Perle. Ella legt ihn in eine Dose. Am Abend legt sie die Dose unter ihr Kissen. Ihr kleiner Bruder Max schaut traurig. „Ich will auch einen Wackelzahn“, sagt er. Ella lacht. „Dann musst du erst noch ein bisschen wachsen.“</p>
+  </section>
+  <section class="lesetext k1" id="k1-stiefel" aria-labelledby="k1-stiefel-titel">
+    <h3 id="k1-stiefel-titel">Wo ist der Stiefel?</h3>
+    <p class="lt-meta">Klasse 1 · 143 Wörter · <a href="leseflitz-lesetexte-klasse-1.pdf#page=2">Als PDF drucken</a></p>
+    <p class="lt-text">Leni ist in den Ferien bei Opa auf dem Bauernhof. Sie hat neue Gummistiefel. Die Stiefel sind rot und glänzen. Am Abend stellt Leni die Stiefel vor den Stall. Am Morgen ist nur noch ein Stiefel da. Wo ist der andere? Leni sucht hinter dem Traktor. Da ist er nicht. Sie sucht bei den Hühnern. Da ist er auch nicht. Opa sucht im Heu. Nichts. „Vielleicht hat ihn der Fuchs geholt“, sagt Opa. Leni muss lachen. „Ein Fuchs mit einem Stiefel? So ein Quatsch!“ Dann hört sie ein Meckern. Es kommt aus dem Stall. Dort steht die Ziege Frieda. Sie hat etwas Rotes im Maul. Es ist der Stiefel! Frieda kaut ganz zufrieden darauf herum. Opa nimmt ihr den Stiefel weg. Er ist ein bisschen nass, aber noch heil. „Frieda mag eben Rot“, sagt Opa. Ab jetzt schlafen die Stiefel in Lenis Zimmer.</p>
+  </section>
+  <section class="lesetext k1" id="k1-bus" aria-labelledby="k1-bus-titel">
+    <h3 id="k1-bus-titel">Schneller als der Bus</h3>
+    <p class="lt-meta">Klasse 1 · 145 Wörter · <a href="leseflitz-lesetexte-klasse-1.pdf#page=3">Als PDF drucken</a></p>
+    <p class="lt-text">Nils und Mama wollen in die Stadt. Sie warten an der Haltestelle. Neben der Haltestelle steht ein großer Kran. Nils schaut nach oben. Der Kran hebt ein langes Rohr. Das ist so spannend! Da kommt der Bus. Die Tür geht auf. Nils schaut immer noch auf den Kran. Die Tür geht wieder zu. Der Bus fährt los. „Oh nein!“, ruft Mama. „Der nächste Bus kommt erst in einer halben Stunde.“ „Dann gehen wir eben zu Fuß“, sagt Nils. Sie gehen los. Sie gehen über eine Brücke und durch einen kleinen Park. An der großen Straße ist ein Stau. Die Autos stehen. Der Bus steht auch. Nils winkt dem Fahrer. Der Fahrer winkt zurück. Nils und Mama gehen weiter. Am Markt sind sie zuerst da. Dann kommt auch der Bus. „Siehst du“, sagt Nils stolz. „Wir sind schneller als der Bus.“ Mama lacht. „Aber nur heute.“</p>
+  </section>
+  <h2 id="klasse-2">Lesetexte für die 2. Klasse</h2>
+  <p class="note">Drei Texte mit je etwa 200 Wörtern. <a href="leseflitz-lesetexte-klasse-2.pdf">Alle drei als PDF zum Ausdrucken</a> (eine Seite pro Text).</p>
+  <section class="lesetext k2" id="k2-fahrrad" aria-labelledby="k2-fahrrad-titel">
+    <h3 id="k2-fahrrad-titel">Papa lässt los</h3>
+    <p class="lt-meta">Klasse 2 · 199 Wörter · <a href="leseflitz-lesetexte-klasse-2.pdf#page=1">Als PDF drucken</a></p>
+    <p class="lt-text">Ayla will endlich ohne Stützräder Fahrrad fahren. Ihre Freundin Greta kann es schon lange. Am Sonntag schraubt Papa die Stützräder ab. Ayla setzt den Helm auf und steigt auf das Rad. Ihr Herz klopft laut. „Ich halte dich fest“, sagt Papa. Er hält den Gepäckträger mit beiden Händen. Ayla tritt in die Pedale. Das Rad wackelt hin und her. Nach ein paar Metern kippt es fast um, aber Papa hält sie fest. „Noch mal“, sagt Ayla. Sie probieren es wieder und wieder. Mit der Zeit wackelt das Rad weniger. Papa schnauft schon, denn er muss die ganze Zeit neben ihr herlaufen. Ayla schaut nicht mehr auf den Boden, sondern nach vorn. Sie fährt einen großen Bogen um den Spielplatz. „Halt mich weiter fest, Papa!“, ruft sie. Aber niemand antwortet. Ayla dreht vorsichtig den Kopf. Papa steht weit hinten am Tor und winkt. Er hat schon lange losgelassen! Vor Schreck bremst Ayla und stellt beide Füße auf den Boden. Dann muss sie lachen. Sie ist ganz allein gefahren, einmal um den ganzen Spielplatz. Papa kommt angelaufen und klatscht. „Du bist eine richtige Radfahrerin“, sagt er. Am Abend ruft Ayla sofort Greta an. „Morgen fahren wir zusammen zur Eisdiele“, sagt sie.</p>
+  </section>
+  <section class="lesetext k2" id="k2-flohmarkt" aria-labelledby="k2-flohmarkt-titel">
+    <h3 id="k2-flohmarkt-titel">Der Flohmarkt</h3>
+    <p class="lt-meta">Klasse 2 · 199 Wörter · <a href="leseflitz-lesetexte-klasse-2.pdf#page=2">Als PDF drucken</a></p>
+    <p class="lt-text">Am Samstag ist Flohmarkt auf dem Schulhof. Jana will ihre alten Spielsachen verkaufen. Am Freitag räumt sie ihr Zimmer auf. Sie findet ein Puzzle, zwei Bücher, eine Puppe und viele kleine Autos. Alles legt sie in eine große Kiste. Mama malt ein Schild mit den Preisen. Am Samstag stehen sie früh auf. Jana legt eine Decke auf den Boden und breitet alle Sachen aus. Bald kommen die ersten Leute. Eine alte Dame schaut sich lange die Puppe an, aber sie kauft sie nicht. Ein Junge kauft die Autos. Eine Frau nimmt die Bücher mit. Jana zählt das Geld. Sie hat schon fünf Euro! Dann geht sie mit Mama über den Flohmarkt. An einem Stand gibt es Comics. Jana kauft drei Stück. An einem anderen Stand liegt ein Plüschpferd mit einer langen Mähne. Das muss sie auch haben. Es kostet zwei Euro. Und dann findet sie noch eine Kiste mit bunten Murmeln. Am Mittag ist das Geld weg. Zu Hause packt Jana ihre Tasche aus. Mama zählt alles nach und schüttelt den Kopf. „Heute Morgen wolltest du dein Zimmer leer machen“, sagt sie. „Jetzt hast du mehr Sachen als vorher.“ Jana grinst. „Dann machen wir eben nächsten Samstag wieder Flohmarkt.“</p>
+  </section>
+  <section class="lesetext k2" id="k2-gewitter" aria-labelledby="k2-gewitter-titel">
+    <h3 id="k2-gewitter-titel">Das Gewitter</h3>
+    <p class="lt-meta">Klasse 2 · 202 Wörter · <a href="leseflitz-lesetexte-klasse-2.pdf#page=3">Als PDF drucken</a></p>
+    <p class="lt-text">Es ist schon spät, aber Amelie kann nicht schlafen. Draußen ist es heiß und still. Plötzlich wird es im Zimmer ganz hell. Kurz danach donnert es laut. Amelie zieht die Decke über den Kopf und ruft nach Papa. Papa setzt sich zu ihr auf das Bett. „Weißt du was?“, sagt er. „Wir können ausrechnen, wie weit das Gewitter weg ist.“ Amelie schaut unter der Decke hervor. „Wie geht das denn?“ „Wenn es blitzt, zählen wir langsam, bis es donnert. Drei Zahlen sind ungefähr ein Kilometer.“ Da blitzt es wieder. Sie zählen zusammen: eins, zwei, drei, vier, fünf, sechs. Dann donnert es. „Sechs geteilt durch drei“, sagt Papa. „Das Gewitter ist zwei Kilometer weg.“ Beim nächsten Blitz zählen sie bis neun. „Drei Kilometer“, ruft Amelie. „Es wird weiter weg!“ Jetzt hat sie gar nicht mehr so viel Angst. Sie wartet sogar auf den nächsten Blitz. Es dauert eine ganze Weile. Der Regen trommelt gegen das Fenster. Die Blitze werden schwächer, und der Donner klingt nur noch wie ein leises Brummen. Beim letzten Donner zählt Amelie bis zwanzig. Papa ist inzwischen eingeschlafen. Amelie deckt ihn mit ihrer Decke zu. „Gute Nacht, Papa“, flüstert sie. „Das Gewitter ist weg. Du musst keine Angst mehr haben.“</p>
+  </section>
+  <h2 id="klasse-3">Lesetexte für die 3. Klasse</h2>
+  <p class="note">Drei Texte mit je etwa 230 Wörtern. <a href="leseflitz-lesetexte-klasse-3.pdf">Alle drei als PDF zum Ausdrucken</a> (eine Seite pro Text).</p>
+  <section class="lesetext k3" id="k3-kraehe" aria-labelledby="k3-kraehe-titel">
+    <h3 id="k3-kraehe-titel">Der Dieb am Fenster</h3>
+    <p class="lt-meta">Klasse 3 · 234 Wörter · <a href="leseflitz-lesetexte-klasse-3.pdf#page=1">Als PDF drucken</a></p>
+    <p class="lt-text">Seit Montag geschah in der Klasse 3b etwas Seltsames. Jeden Tag fehlte jemandem ein Teil des Pausenbrots. Erst war es Leonies Käsebrot, dann Antons Apfelschnitze und am Mittwoch sogar ein ganzer Müsliriegel. Die Kinder sahen sich misstrauisch an. War etwa jemand aus der Klasse ein Dieb? Frau Albers, die Lehrerin, wollte keinen Streit. „Wir lösen das wie richtige Detektive“, schlug sie vor. Die Kinder teilten sich in Gruppen auf. Eine Gruppe schrieb auf, wann die Brote verschwunden waren. Eine andere untersuchte die Ranzen und die Garderobe. Schnell fiel ihnen etwas auf: Es traf immer nur die Kinder, deren Ranzen am Fenster hingen. Außerdem stand das Fenster in der Pause jedes Mal offen, damit frische Luft hereinkam. Auf dem Fensterbrett fand Anton ein paar Krümel und eine lange, schwarze Feder. Jetzt hatten sie einen Verdacht. Am Donnerstag stellten sie eine Falle. Sie legten ein Stück Brot gut sichtbar in eine offene Dose und versteckten sich hinter der Tür. Es dauerte nicht lange. Mit einem leisen Flattern landete eine Krähe auf dem Fensterbrett. Sie legte den Kopf schief, hüpfte in die Klasse und pickte geschickt nach dem Brot. Dann flog sie mit ihrer Beute zurück auf den Baum vor der Schule. Die Kinder konnten sich vor Lachen kaum halten. Der Dieb war gefunden! Seitdem bleibt das Fenster in der Pause zu. Und auf dem Schulhof hängt jetzt ein Futterhaus, das die Klasse 3b selbst gebaut hat.</p>
+  </section>
+  <section class="lesetext k3" id="k3-fahrstuhl" aria-labelledby="k3-fahrstuhl-titel">
+    <h3 id="k3-fahrstuhl-titel">Stecken geblieben</h3>
+    <p class="lt-meta">Klasse 3 · 230 Wörter · <a href="leseflitz-lesetexte-klasse-3.pdf#page=2">Als PDF drucken</a></p>
+    <p class="lt-text">Ronja und ihr kleiner Bruder Juri wohnten im achten Stock eines großen Hauses mitten in der Stadt. Meistens fuhren sie mit dem Fahrstuhl nach oben. An einem Dienstag stieg im Erdgeschoss auch Herr Petersen ein, der Nachbar aus dem neunten Stock. Herr Petersen grüßte nie und schaute immer schlecht gelaunt. Die Kinder nannten ihn heimlich „Herr Grummel“. Zwischen dem vierten und dem fünften Stock ruckelte es plötzlich. Das Licht flackerte, und der Fahrstuhl blieb stehen. Juri bekam große Augen und griff nach Ronjas Hand. Draußen hörte man nur noch das leise Summen der Lüftung. Herr Petersen drückte ruhig auf den Notrufknopf. Eine Stimme aus dem Lautsprecher versprach, dass bald ein Techniker käme. „Das kann dauern“, brummte Herr Petersen. Dann setzte er sich auf seine Einkaufstasche und fragte: „Kennt ihr den Witz von der Ameise und dem Elefanten?“ Die Kinder schüttelten den Kopf. Herr Petersen erzählte ihn so lustig, dass Juri vor Lachen Schluckauf bekam. Danach erzählte er noch einen und noch einen. Früher habe er als Clown in einem Zirkus gearbeitet, verriet er. Ronja konnte es kaum glauben. Nach einer halben Stunde ruckelte es wieder, und der Fahrstuhl fuhr weiter. Im achten Stock öffnete sich die Tür. Mama wartete schon besorgt im Flur. „Das war der beste Fahrstuhl aller Zeiten!“, rief Juri. Seitdem grüßen die Kinder Herrn Petersen jeden Tag. Und er grüßt zurück, manchmal sogar mit einer roten Nase.</p>
+  </section>
+  <section class="lesetext k3" id="k3-theater" aria-labelledby="k3-theater-titel">
+    <h3 id="k3-theater-titel">Die Königin vergisst ihren Text</h3>
+    <p class="lt-meta">Klasse 3 · 229 Wörter · <a href="leseflitz-lesetexte-klasse-3.pdf#page=3">Als PDF drucken</a></p>
+    <p class="lt-text">Die Klasse 3a probte seit Wochen für ein Theaterstück. Es hieß „Der König ohne Krone“, und Luisa durfte die Königin spielen. Sie hatte die längste Rolle von allen und übte jeden Abend vor dem Spiegel. Am Tag der Aufführung war die Aula bis auf den letzten Platz gefüllt. In der ersten Reihe saßen Luisas Eltern und ihre Oma. Hinter dem Vorhang zitterten Luisa die Knie. Das Stück begann gut. Die Kinder sprachen laut und deutlich, und das Publikum lachte an den richtigen Stellen. Dann kam Luisas großer Auftritt. Sie trat in die Mitte der Bühne, öffnete den Mund und wusste plötzlich kein einziges Wort mehr. In ihrem Kopf war alles leer. Sie spürte, wie ihre Wangen heiß und rot wurden. Hinter der Kulisse flüsterte Lukas ihr den Satz zu, aber sie verstand ihn nicht. Die Stille wurde immer länger. Da fiel Luisas Blick auf den Thron, auf dem die Krone des Königs lag. Kurz entschlossen nahm sie die Krone, setzte sie sich selbst auf und rief: „Ab heute regiere ich allein!“ Das stand zwar nicht im Text, aber das Publikum jubelte. Aaron, der den König spielte, machte sofort mit und tat schrecklich beleidigt. Die anderen Kinder spielten einfach weiter, und am Ende passte alles wieder zusammen. Nach der Vorstellung klatschten die Zuschauer so lange wie noch nie. Die Lehrerin lachte und sagte: „So machen wir es nächstes Jahr wieder.“</p>
+  </section>
+  <h2 id="klasse-4">Lesetexte für die 4. Klasse</h2>
+  <p class="note">Drei Texte mit je etwa 255 Wörtern. <a href="leseflitz-lesetexte-klasse-4.pdf">Alle drei als PDF zum Ausdrucken</a> (eine Seite pro Text).</p>
+  <section class="lesetext k4" id="k4-stromausfall" aria-labelledby="k4-stromausfall-titel">
+    <h3 id="k4-stromausfall-titel">Der Abend ohne Strom</h3>
+    <p class="lt-meta">Klasse 4 · 255 Wörter · <a href="leseflitz-lesetexte-klasse-4.pdf#page=1">Als PDF drucken</a></p>
+    <p class="lt-text">An einem dunklen Novemberabend saß Familie Brandt gerade beim Abendessen, als plötzlich alle Lampen gleichzeitig ausgingen. Auch der Kühlschrank hörte auf zu brummen, und auf dem Herd blieb die Suppe halb warm stehen. Noah tastete sich zum Fenster und stellte fest, dass in der ganzen Straße kein einziges Licht mehr brannte. „Stromausfall“, sagte sein Vater und holte eine Taschenlampe und ein paar Kerzen aus der Schublade. Zuerst fanden alle die Situation ziemlich ärgerlich. Der Fernseher funktionierte nicht, das Internet war weg, und die Akkus der Handys waren fast leer. Noahs Schwester Sofia beschwerte sich, weil sie ihre Lieblingsserie nicht weitersehen konnte. Schließlich kramte die Mutter ein altes Brettspiel aus dem Schrank, das seit Jahren niemand mehr angerührt hatte. Im flackernden Kerzenlicht wirkten die Spielfiguren beinahe geheimnisvoll. Noah formte mit den Händen einen Hasen, dessen riesiger Schatten über die Tapete hoppelte. Nach der ersten Runde wollte niemand mehr aufhören. Der Vater verlor dreimal hintereinander und behauptete, die Würfel seien verzaubert. Später klingelte es an der Tür. Die Nachbarin Frau Lorenz stand mit einer Laterne davor und fragte, ob sie sich ein paar Streichhölzer leihen dürfe. Sie blieb gleich zum Spielen und brachte sogar eine Dose Plätzchen mit. Gegen zehn Uhr flackerten die Lampen auf einmal wieder auf, und der Kühlschrank begann zu summen. Alle blinzelten in das grelle Licht. Der Vater griff nach der Fernbedienung, doch Sofia hielt seine Hand fest. „Lass uns lieber noch eine Runde spielen“, sagte sie. Seitdem gibt es bei Familie Brandt jeden Freitag einen Abend ohne Strom, und zwar ganz freiwillig.</p>
+  </section>
+  <section class="lesetext k4" id="k4-nebel" aria-labelledby="k4-nebel-titel">
+    <h3 id="k4-nebel-titel">Spurensuche im Nebel</h3>
+    <p class="lt-meta">Klasse 4 · 253 Wörter · <a href="leseflitz-lesetexte-klasse-4.pdf#page=2">Als PDF drucken</a></p>
+    <p class="lt-text">In den Herbstferien wanderte Theo mit seiner Großmutter auf einen Berg in den Alpen. Oma Gerda war früher Bergführerin gewesen und kannte fast jeden Weg in der Gegend. Am Morgen schien die Sonne, und vom Gipfel aus konnten sie bis zu den schneebedeckten Gletschern sehen. Doch während sie ihre Brote aßen, zogen von Westen dichte, graue Wolken heran. Innerhalb weniger Minuten war die Sicht so schlecht, dass Theo kaum noch seine eigenen Schuhe erkennen konnte. Ihm wurde mulmig zumute. Selbst die Kuhglocken, die eben noch von der Alm heraufgeklungen hatten, waren plötzlich verstummt. Wie sollten sie in diesem Nebel den richtigen Weg ins Tal finden? Oma Gerda blieb ganz ruhig. Sie erklärte ihm, dass die Wanderwege in den Bergen mit rot-weißen Farbzeichen markiert sind, die auf Felsen und Pfosten gemalt werden. „Von einer Markierung aus kann man meistens schon die nächste sehen“, sagte sie. „Du bist heute unser Spurensucher.“ Langsam stiegen sie bergab. Theo hielt angestrengt Ausschau, und jedes Mal, wenn er wieder einen Farbstreifen entdeckte, rief er laut: „Hier!“ Einmal verloren sie die Spur und mussten ein Stück zurückgehen, bis Theo die Markierung an einem umgestürzten Baumstamm fand. Nach zwei Stunden lichtete sich der Nebel allmählich, und unter ihnen tauchte das Dach der Berghütte auf. Dort bestellten sie zwei große Tassen heiße Schokolade. Oma Gerda zwinkerte ihm zu. „Ehrlich gesagt“, gestand sie, „kenne ich diesen Weg so gut, dass ich ihn auch mit geschlossenen Augen gefunden hätte.“ Theo tat empört, aber eigentlich war er stolz, dass er sie trotzdem sicher hinuntergeführt hatte.</p>
+  </section>
+  <section class="lesetext k4" id="k4-bienen" aria-labelledby="k4-bienen-titel">
+    <h3 id="k4-bienen-titel">Das Geheimnis auf dem Dach</h3>
+    <p class="lt-meta">Klasse 4 · 255 Wörter · <a href="leseflitz-lesetexte-klasse-4.pdf#page=3">Als PDF drucken</a></p>
+    <p class="lt-text">Für die neue Ausgabe der Schülerzeitung sollte Kemal ein Interview führen. Die Redaktion, das waren sechs Kinder aus der vierten Klasse, hatte ihm ausgerechnet den Hausmeister Herrn Okafor zugeteilt. Kemal war enttäuscht, denn er hätte lieber die Bürgermeisterin oder wenigstens einen Fußballspieler befragt. Was sollte ein Hausmeister schon Spannendes erzählen? Lustlos schrieb er ein paar Fragen auf einen Zettel und klopfte in der großen Pause an die Tür der Werkstatt. Herr Okafor bot ihm einen Stuhl an und hörte sich die erste Frage geduldig an. Dann erzählte er, dass er vor dem Unterricht als Erstes die Heizung kontrolliere und danach die Bienen besuche. Kemal stutzte. „Welche Bienen?“, fragte er. Herr Okafor lächelte, holte einen Schlüssel und führte ihn eine schmale Treppe hinauf auf das Flachdach der Turnhalle. Dort standen drei hölzerne Bienenkästen, um die es leise summte. Herr Okafor reichte Kemal einen Hut mit einem feinen Netz, damit er ganz nah herangehen konnte. Seit vier Jahren hielt der Hausmeister hier Bienenvölker, ohne dass die meisten Kinder davon wussten. Er erklärte, dass die Bienen oft mehrere Kilometer weit fliegen, um Nektar zu sammeln, und dass ein einziges Volk im Sommer aus vielen Tausend Tieren besteht. Kemal schrieb so schnell, dass ihm die Hand wehtat. Zum Abschied durfte er sogar ein Stück Wabe probieren. Am Ende hatte er sieben Seiten Notizen statt einer halben. Sein Artikel erschien auf der Titelseite der Schülerzeitung, mit einem Foto von Herrn Okafor im Imkeranzug. Beim Schulfest verkaufte die Redaktion sogar Honig vom Turnhallendach, und nach einer Stunde war jedes Glas ausverkauft.</p>
+  </section>
+  <!-- LESETEXTE:ENDE -->
+
+  <h2 id="tempo">Wie schnell liest mein Kind?</h2>
+  <p>Mit unserem <a href="woerter-pro-minute.html#check">Lesetempo-Check</a> seht ihr, wie viele Wörter euer Kind in einer
+    Minute liest – am aussagekräftigsten im Vergleich mit sich selbst, etwa alle vier Wochen. Der Check nutzt eigene,
+    andere Texte als diese Seite: Beim Messen soll euer Kind einen Text lesen, den es noch nicht kennt. Die Texte hier sind
+    zum Üben da. Warum manche Kinder lange stockend lesen und was dann hilft, steht im Ratgeber
+    <a href="kind-liest-stockend.html">Kind liest stockend</a>.</p>
+
+  <h2 id="hilft">So hilft Leseflitz beim Üben</h2>
+  <p>Wer flüssig lesen will, muss häufige Wörter auf einen Blick erkennen. Genau das übt Leseflitz: Ein Wort erscheint,
+    euer Kind liest es laut, ihr tippt weiter – fünf Minuten am Tag. Wörter, die noch schwerfallen, sammelt die Wortklinik
+    und wiederholt sie, bis sie an vier Übungstagen hintereinander gut gelesen sind. Die Texte auf dieser Seite sind dann
+    der nächste Schritt: dieselben Wörter, aber im Zusammenhang einer Geschichte.</p>
+  <div class="cta">
+    <p class="abo">Sieben Tage lang ist alles freigeschaltet. Danach übt ein Kind dauerhaft gratis mit der Liste
+      „100 häufigste Wörter“ und der Wortklinik, oder ihr nehmt das Jahresabo für
+      <span class="preis">6,99&nbsp;€</span> im Jahr für die ganze Familie. Keine Werbung, kein Tracking.</p>
+    <div class="stores" data-place="ratgeber">
+      <a data-os="ios" href="https://apps.apple.com/de/app/leseflitz/id6828036647?mt=8&amp;pt=129698009&amp;ct=web-ratgeber"><img src="img/badge-appstore-de.svg" alt="Laden im App Store" width="120" height="40"></a>
+      <a data-os="android" href="https://play.google.com/store/apps/details?id=de.leseflitz.app&amp;referrer=utm_source%3Dleseflitz.de%26utm_medium%3Dweb%26utm_campaign%3Dratgeber"><img src="img/badge-googleplay-de.webp" alt="Jetzt bei Google Play" width="166" height="64"></a>
+    </div>
+    <p><a href="./">Mehr über Leseflitz</a></p>
+  </div>
+
+  <h2 id="fragen">Häufige Fragen</h2>
+  <div class="faq">
+    <details><summary>Welcher Lesetext passt zu meinem Kind?</summary>
+      <p>Die Klassenstufe ist nur ein Anhaltspunkt. Fangt lieber eine Stufe leichter an. Bleibt euer Kind bei vielen
+        Wörtern hängen, nehmt einen leichteren Text; liest es ihn schon beim ersten Mal flüssig, darf es der nächste
+        sein.</p></details>
+    <details><summary>Wie oft soll mein Kind einen Text lesen?</summary>
+      <p>Ruhig zwei- oder dreimal an verschiedenen Tagen. Wiederholtes lautes Lesen kurzer Texte gilt als bewährte Übung
+        für die Leseflüssigkeit; beim zweiten Mal klingt es meist schon flüssiger.</p></details>
+    <details><summary>Wie lange sollte mein Kind am Tag lesen üben?</summary>
+      <p>Zehn Minuten am Tag reichen. Kurz und regelmäßig bringt mehr als eine lange Übungsstunde am Wochenende. Hört auf,
+        solange es noch Spaß macht.</p></details>
+    <details><summary>Kann ich mit diesen Texten das Lesetempo messen?</summary>
+      <p>Dafür gibt es den <a href="woerter-pro-minute.html#check">Lesetempo-Check</a>. Er nutzt eigene, andere Texte,
+        damit euer Kind beim Messen einen unbekannten Text liest. Die Texte hier sind zum Üben gedacht.</p></details>
+  </div>
+
+  <h2>Weiterlesen</h2>
+  <ul class="weiter">
+    <li><a href="lesefluessigkeit-ueben.html">Leseflüssigkeit üben: So geht’s zu Hause</a></li>
+    <li><a href="woerter-pro-minute.html">Lesegeschwindigkeit: Wörter pro Minute nach Klasse, mit Lesetempo-Check</a></li>
+    <li><a href="haeufigste-woerter.html">Sichtwortschatz: die häufigsten Wörter als PDF-Liste</a></li>
+    <li><a href="blitzlesen.html">Blitzlesen: so geht’s zu Hause – mit Wortlisten</a></li>
+    <li><a href="erstlesebuecher.html">10 Erstlesebücher, die Kinder gern lesen</a></li>
+    <li><a href="ratgeber.html">Alle Ratgeber</a></li>
+  </ul>
+
+  <div class="autor">
+    <p><b>Über den Autor:</b> Henning Mielke ist Vater von drei Kindern und hat Leseflitz für sie entwickelt. Seine
+      Kinder üben damit jeden Tag fünf Minuten. <a href="ueber-leseflitz.html#ratgeber">So entstehen unsere Ratgeber</a></p>
+  </div>
+
+  <h2>Quellen</h2>
+  <ol class="quellen">
+    <li id="q1">BiSS: Handreichung Durchgängige Leseförderung (regelmäßige Leseübungen als zentrales Element der
+      Förderung der Leseflüssigkeit im Primarbereich; Lautleseverfahren mit wiederholtem lautem Lesen kurzer Texte).
+      <a href="https://www.biss-sprachbildung.de/pdf/biss-handreichung-durchgaengige-lesefoerderung.pdf" rel="noopener">biss-sprachbildung.de (PDF)</a></li>
+  </ol>
+  </article>
+
+  </main>
+
+  <footer>
+    <span>© 2026 LINICA GmbH</span>
+    <a href="./">Start</a>
+    <a href="ratgeber.html">Ratgeber</a>
+    <a href="ueber-leseflitz.html">Über Leseflitz</a>
+    <a href="leseflitz-auf-einen-blick.html">Auf einen Blick</a>
+    <a href="impressum.html">Impressum</a>
+    <a href="datenschutz.html">Datenschutz</a>
+    <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>
+  </footer>
+</div>
+<script src="stores.js"></script>
+</body>
+</html>

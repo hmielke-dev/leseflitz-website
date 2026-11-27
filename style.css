@@ -107,3 +107,11 @@ address{font-style:normal}
 .pdf-knopf a:focus-visible{outline:3px solid var(--mustard);outline-offset:3px}
 .pdf-knopf span{color:var(--ink-soft);font-size:.92rem}
 .weiter{margin:0;padding-left:1.2rem;display:grid;gap:.35rem}
+/* Lesetexte (lesetexte.html): Andika wie im Lesetempo-Check, große Schrift, ruhiger Zeilenabstand */
+@font-face{font-family:'Andika';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/andika-sil-400.woff2) format('woff2')}
+.lesetext{margin:1rem 0;padding:.9rem 1rem 1rem;background:var(--card);border:1px solid var(--line);border-radius:.8rem;scroll-margin-top:1rem}
+.lesetext h3{margin:0 0 .15rem}
+.lesetext .lt-meta{margin:0 0 .6rem;color:var(--ink-soft);font-size:.9rem}
+.lesetext .lt-text{margin:0;max-width:38rem;font-family:Andika,Nunito,sans-serif;font-feature-settings:"cv30" 1,"cv39" 1;font-size:1.25rem;line-height:1.75;hyphens:manual}
+.lesetext.k1 .lt-text{font-size:1.4rem;line-height:1.9}
+.lesetext.k4 .lt-text{font-size:1.15rem}
