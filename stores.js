@@ -6,7 +6,7 @@
    fb-gruppe, presse, instagram, website): Apple bekommt ct=<kürzel>, Google utm_source=<kürzel>. Ohne gültiges Kürzel
    (nur a–z, 0–9, Bindestrich, höchstens 30 Zeichen) gilt „qr“ – das ist der QR-Code auf der Startseite.
    APPLE_PT = Anbieter-Kennung aus App Store Connect (optional, hängt sich an die Apple-Links). */
-var APPLE_ID = "6828036647", APPLE_PT = "";
+var APPLE_ID = "6828036647", APPLE_PT = "129698009";
 (function(){
   var GOOGLE = "https://play.google.com/store/apps/details?id=de.leseflitz.app&referrer=";
   function apple(ct){ return "https://apps.apple.com/de/app/leseflitz/id"+APPLE_ID+"?mt=8&ct="+ct+(APPLE_PT ? "&pt="+APPLE_PT : ""); }
