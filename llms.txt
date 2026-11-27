@@ -20,12 +20,13 @@ Leseflitz hat Henning Mielke, Vater von drei Kindern, für seine Tochter entwick
 ## Kostenlose Werkzeuge
 
 - [Lesetempo-Check: Wörter pro Minute nach Klasse](https://leseflitz.de/woerter-pro-minute.html): Richtwerte fürs Lesetempo in der Grundschule und ein Check im Browser – das Kind liest eine Minute laut, ohne Anmeldung
-- [Häufige Wörter für Erstleser als PDF](https://leseflitz.de/haeufigste-woerter.html): 100 Wörter, die Kindern beim Lesen ständig begegnen, zum Ausdrucken
+- [Sichtwortschatz: häufige Wörter als PDF](https://leseflitz.de/haeufigste-woerter.html): 100 Wörter, die Kindern beim Lesen ständig begegnen, zum Ausdrucken
 
 ## Ratgeber für Eltern
 
 - [Ratgeber-Übersicht](https://leseflitz.de/ratgeber.html): alle Ratgeber zu Lesen lernen in der Grundschule
 - [Leseflüssigkeit üben](https://leseflitz.de/lesefluessigkeit-ueben.html): was Leseflüssigkeit ist und fünf Methoden für zu Hause
+- [Blitzlesen](https://leseflitz.de/blitzlesen.html): was Blitzlesen ist, Ablauf zu Hause und Wortlisten in vier Stufen
 - [Kind liest stockend](https://leseflitz.de/kind-liest-stockend.html): warum Kinder Wort für Wort lesen und was hilft
 - [Kind rät beim Lesen](https://leseflitz.de/kind-raet-beim-lesen.html): warum Kinder raten und wie man es ruhig abgewöhnt
 - [Lange Wörter lesen](https://leseflitz.de/lange-woerter-lesen.html): Silben und Wortteile als Hilfe
@@ -38,9 +39,10 @@ Leseflitz hat Henning Mielke, Vater von drei Kindern, für seine Tochter entwick
 - [Vorlesebücher](https://leseflitz.de/vorlesebuecher.html): elf Lieblingsbücher zum Vorlesen, nach Alter
 - [Lern-Apps in der Grundschule](https://leseflitz.de/lern-apps-sinnvoll.html): was Studien sagen und acht Fragen, an denen man eine gute App erkennt
 - [Schlechte Deutschnote im Halbjahreszeugnis](https://leseflitz.de/halbjahreszeugnis-deutsch.html): ruhig reagieren und gezielt üben
-- [Anzeichen für LRS](https://leseflitz.de/lrs-anzeichen.html): woran Eltern eine Lese-Rechtschreib-Schwäche erkennen
+- [LRS-Symptome](https://leseflitz.de/lrs-anzeichen.html): woran Eltern eine Lese-Rechtschreibschwäche erkennen
 - [LRS oder Legasthenie](https://leseflitz.de/lrs-legasthenie-unterschied.html): die Begriffe und ihr Unterschied
 - [LRS-Test](https://leseflitz.de/lrs-test.html): wo und wie eine LRS festgestellt wird
+- [LRS-Förderung zu Hause](https://leseflitz.de/lrs-foerderung-zu-hause.html): was wirkt und ein Übungsplan für 10–15 Minuten am Tag
 - [Nachteilsausgleich bei LRS](https://leseflitz.de/nachteilsausgleich-lrs.html): Nachteilsausgleich und Notenschutz
 - [Lerntherapie bei LRS: Wer zahlt?](https://leseflitz.de/lerntherapie-kosten.html): Kostenübernahme durch das Jugendamt nach § 35a SGB VIII
 
