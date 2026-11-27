@@ -13,7 +13,7 @@ Leseflitz hat Henning Mielke, Vater von drei Kindern, für seine Tochter entwick
 - Lesetempo-Check: alle vier Wochen eine Minute laut lesen, Eltern sehen die Wörter pro Minute im Verlauf
 - Für Eltern: Auswertung je Kind, bis zu 8 Kinder, mehrere Geräte und zweites Elternteil, Erinnerung zur Übungszeit
 - Preis: kostenlos laden, 7 Tage alles testen, danach 6,99 € im Jahr für die ganze Familie oder gratis weiter mit einem Kind und den 100 häufigsten Wörtern
-- Datenschutz: keine Werbung, kein Tracking, keine Analyse-Dienste; Server in Frankfurt am Main; von Kindern nur Vorname und ein Bild aus der App; Elternbereich hinter einer Rechenaufgabe
+- Datenschutz: keine Werbung, kein Tracking, keine Analyse-Dienste; Server in Frankfurt am Main; von Kindern nur Vorname oder Spitzname und ein Bild aus der App, freiwillig Klasse und Übungsziel; Elternbereich hinter einer Rechenaufgabe
 - App Store: https://apps.apple.com/de/app/leseflitz/id6828036647
 - Google Play: https://play.google.com/store/apps/details?id=de.leseflitz.app
 
@@ -40,7 +40,7 @@ Leseflitz hat Henning Mielke, Vater von drei Kindern, für seine Tochter entwick
 - [Vorlesebücher](https://leseflitz.de/vorlesebuecher.html): elf Lieblingsbücher zum Vorlesen, nach Alter
 - [Lern-Apps in der Grundschule](https://leseflitz.de/lern-apps-sinnvoll.html): was Studien sagen und acht Fragen, an denen man eine gute App erkennt
 - [Schlechte Deutschnote im Halbjahreszeugnis](https://leseflitz.de/halbjahreszeugnis-deutsch.html): ruhig reagieren und gezielt üben
-- [LRS-Symptome](https://leseflitz.de/lrs-anzeichen.html): woran Eltern eine Lese-Rechtschreibschwäche erkennen
+- [LRS-Symptome](https://leseflitz.de/lrs-anzeichen.html): woran Eltern eine Lese-Rechtschreib-Schwäche erkennen
 - [LRS oder Legasthenie](https://leseflitz.de/lrs-legasthenie-unterschied.html): die Begriffe und ihr Unterschied
 - [LRS-Test](https://leseflitz.de/lrs-test.html): wo und wie eine LRS festgestellt wird
 - [LRS-Förderung zu Hause](https://leseflitz.de/lrs-foerderung-zu-hause.html): was wirkt und ein Übungsplan für 10–15 Minuten am Tag
