@@ -24,7 +24,8 @@ Leseflitz hat Henning Mielke, Vater von drei Kindern, für seine Tochter entwick
 
 ## Ratgeber für Eltern
 
-- [Ratgeber-Übersicht](https://leseflitz.de/ratgeber.html): alle Ratgeber zu Lesen lernen in der Grundschule
+- [Ratgeber-Übersicht](https://leseflitz.de/ratgeber.html): alle Ratgeber zu Lesen üben in der Grundschule
+- [Lesen lernen](https://leseflitz.de/lesen-lernen.html): wie Kinder lesen lernen, von Reimen und Lauten bis zum flüssigen Lesen, und wie Eltern helfen
 - [Leseflüssigkeit üben](https://leseflitz.de/lesefluessigkeit-ueben.html): was Leseflüssigkeit ist und fünf Methoden für zu Hause
 - [Lesetexte für Klasse 1–4](https://leseflitz.de/lesetexte.html): 12 kurze Geschichten zum Vorlesenlassen, je drei pro Klasse, als PDF
 - [Blitzlesen](https://leseflitz.de/blitzlesen.html): was Blitzlesen ist, Ablauf zu Hause und Wortlisten in vier Stufen
